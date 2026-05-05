@@ -1,6 +1,6 @@
 # Agent Skills
 
-This repository contains agent skills for the PlanProviderPro ecosystem.
+This repository contains agent skills for the [PlanProviderPro](https://planprovider.pro/) ecosystem.
 
 ## Usage
 
