@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "name": "planprovider.pro",
+  "description": "Agent skills for searching and evaluating retirement plan providers (401(k), 403(b), DB, cash balance) and researching Form 5500 plan data on planprovider.pro. All site URLs support markdown via Accept: text/markdown content negotiation.",
+  "skills": [
+    {
+      "name": "hire-401k-auditor",
+      "type": "skill-md",
+      "description": "Find and shortlist a qualified independent 401(k) / ERISA plan auditor on planprovider.pro using Form 5500-derived firm data.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/hire-401k-auditor/SKILL.md",
+      "digest": "sha256:20961e3b61d6458093433e076ff7c5765c49fefb3ac31ed323ac1962a89ed9cc"
+    },
+    {
+      "name": "hire-plan-advisor",
+      "type": "skill-md",
+      "description": "Find a 401(k) / 403(b) financial advisor (3(21) or 3(38) ERISA fiduciary) for a defined-contribution retirement plan on planprovider.pro.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/hire-plan-advisor/SKILL.md",
+      "digest": "sha256:fb0ed93d602efc7b6fa992963e4b74e805ead0d84fdb5c3bc6b931817a6497e6"
+    },
+    {
+      "name": "hire-tpa-recordkeeper",
+      "type": "skill-md",
+      "description": "Find a Third-Party Administrator (TPA) or recordkeeper for a 401(k), 403(b), defined benefit, cash balance, or other qualified retirement plan.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/hire-tpa-recordkeeper/SKILL.md",
+      "digest": "sha256:174046f3a75210a6fdbc7b79e9756196b8af7606d87c877a7eb172cd987cbf54"
+    },
+    {
+      "name": "research-plan-health",
+      "type": "skill-md",
+      "description": "Look up Form 5500-derived data on a specific company's retirement plan(s) — current providers, participants, assets, plan type, and health signals.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/research-plan-health/SKILL.md",
+      "digest": "sha256:e95865cea64056342b639df83dbc87cd37b41d495e24d21ff46dfe32bfd7831e"
+    },
+    {
+      "name": "research-401k-benchmarks",
+      "type": "skill-md",
+      "description": "Pull industry averages, medians, and trends for retirement plan metrics (participation, balances, fees, AUM) sliced by state, plan size, or industry.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/research-401k-benchmarks/SKILL.md",
+      "digest": "sha256:89e278726b9876211fc273249cf06869d966209b391d93bfbf43dff8560f0453"
+    }
+  ]
+}
