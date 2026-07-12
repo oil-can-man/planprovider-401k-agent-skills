@@ -1,12 +1,14 @@
 # Agent Skills Directory Submission Progress
 
-Last checked: 2026-07-11
+Last checked: 2026-07-12
 
 This file tracks public distribution work for the [PlanProvider.Pro Agent Skills repository](https://github.com/oil-can-man/planprovider-401k-agent-skills).
 
 ## Scope
 
 - Submitted only Agent Skills. No MCP server listings, server packages, registry records, or community posts were submitted.
+- “Followed backlink” means an HTML link without `nofollow`, `ugc`, or `sponsored` in its `rel` attribute. `noopener` and `noreferrer` alone do not make a link nofollow.
+- Backlinks to the GitHub source repository and backlinks to `planprovider.pro` are tracked separately. A source-repository link is not a PlanProvider.Pro SEO backlink.
 - Skills used in this pass:
   - [`use-form-5500-mcp`](https://github.com/oil-can-man/planprovider-401k-agent-skills/tree/main/use-form-5500-mcp)
   - [`plan-prospecting`](https://github.com/oil-can-man/planprovider-401k-agent-skills/tree/main/plan-prospecting)
@@ -14,50 +16,57 @@ This file tracks public distribution work for the [PlanProvider.Pro Agent Skills
 
 ## Confirmed submissions
 
-| Directory | Skills | Status | Evidence / next step |
-| --- | --- | --- | --- |
-| [MCP.Directory](https://mcp.directory/submit-skill) | `use-form-5500-mcp`, `plan-prospecting` | Submitted; under review | The site confirmed both submissions and said review/publication should occur within 24 hours. |
-| [MCP Market](https://mcpmarket.com/submit) | `use-form-5500-mcp` | Free queue | The site confirmed submission to its free queue; estimated wait was 4–6 weeks. The second skill returned `Failed to submit skill` and was not retried. |
-| [Awesome Skills](https://www.awesomeskills.dev/en/submit) | `use-form-5500-mcp` | Indexed immediately | [Live listing](https://www.awesomeskills.dev/en/skill/planprovider-401k-agent-skills-use-form-5500-mcp). A second deep-link attempt was treated as a duplicate of the first listing, so no duplicate was claimed. |
-| [Skillstore](https://skillstore.io/submit) | `use-form-5500-mcp` | Processing / security review | [Status](https://skillstore.io/submissions/4ac9ad5e-dcdf-4499-8037-4547cf2bd716). The site expects to create a review PR in 5–10 minutes. |
-| [Skillstore](https://skillstore.io/submit) | `plan-prospecting` | Processing / security review | [Status](https://skillstore.io/submissions/7a88d27c-7d39-4fa2-a4de-3f99ad74a142). The site expects to create a review PR in 5–10 minutes. |
+| Directory | Skills | Status | Followed link to GitHub source | Followed link to `planprovider.pro` | Evidence / next step |
+| --- | --- | --- | --- | --- | --- |
+| [MCP.Directory](https://mcp.directory/submit-skill) | `use-form-5500-mcp`, `plan-prospecting` | Submitted; under review | Unknown until the listings publish. Existing MCP.Directory skill pages use a source link with `rel="noopener noreferrer"`, which is followed. | Unknown until the listings publish; no current listing to inspect. | The site confirmed both submissions and said review/publication should occur within 24 hours. |
+| [MCP Market](https://mcpmarket.com/submit) | `use-form-5500-mcp` | Free queue | Unknown until the listing publishes. | Not promised: the free queue explicitly excludes the paid listing’s “Try Now” link. | The site confirmed submission to its free queue; estimated wait was 4–6 weeks. The second skill returned `Failed to submit skill` and was not retried. |
+| [Awesome Skills](https://www.awesomeskills.dev/en/submit) | `use-form-5500-mcp` | Indexed immediately | **Confirmed followed.** The live “View original” anchor has `rel="noreferrer"` and no nofollow value. [Live listing](https://www.awesomeskills.dev/en/skill/planprovider-401k-agent-skills-use-form-5500-mcp). | **None found.** The live page contains no anchor to `planprovider.pro`; its PlanProvider.Pro URLs appear as non-link content. | A second deep-link attempt was treated as a duplicate of the first listing, so no duplicate was claimed. |
+| [Skillstore](https://skillstore.io/submit) | `use-form-5500-mcp` | **Published** | **Confirmed followed.** The live repository anchor has `rel="noopener noreferrer"` and no nofollow value. [Live listing](https://skillstore.io/skills/oil-can-man-use-form-5500-mcp). | **None found.** The live page contains no anchor to `planprovider.pro`. | [Submission status](https://skillstore.io/submissions/4ac9ad5e-dcdf-4499-8037-4547cf2bd716) shows Published and links to the review PR. |
+| [Skillstore](https://skillstore.io/submit) | `plan-prospecting` | **Published** | **Confirmed followed.** The live repository anchor has `rel="noopener noreferrer"` and no nofollow value. [Live listing](https://skillstore.io/skills/oil-can-man-plan-prospecting). | **None found.** The live page contains no anchor to `planprovider.pro`. | [Submission status](https://skillstore.io/submissions/7a88d27c-7d39-4fa2-a4de-3f99ad74a142) shows Published. |
+
+### Backlink conclusion
+
+- Confirmed followed backlinks to the public GitHub source: **Awesome Skills (1)** and **Skillstore (2)**.
+- Confirmed followed backlinks to `planprovider.pro`: **none**.
+- MCP.Directory and MCP Market are still pending/queued, so their final link attributes cannot be confirmed yet.
+- The free MCP Market queue is not the SEO-optimized paid tier: the form says the free option has no “Try Now” link. A paid listing may add a product link, but no paid purchase was made.
 
 ## Agent-skill directories checked
 
-| Directory | Result | Details |
-| --- | --- | --- |
-| [AgenticSkills](https://agenticskills.io/submit) | Blocked | The form returned `Submission review queue is not configured.` Do not retry until the site enables its review queue. |
-| [agentskill.sh](https://agentskill.sh/submit) | Failed on the directory | A GitHub file URL caused all seven repository skills to be marked failed; a raw `SKILL.md` retry returned `Server Error`. No listing was confirmed. |
-| [askill](https://askill.sh/submit) | Failed on the directory | The site found the repository but reported `Found and indexed 0 skills`; the target skill was marked failed. |
-| [Skillery](https://skillery.dev/submit) | Manual auth required | The submit page is gated by “Sign In with GitHub.” |
-| [Claude Skills Directory](https://skillsdir.dev/add) | Manual auth required | Submission is a GitHub issue template and the browser session was not signed in to GitHub. |
-| [KillerSkills](https://killerskills.ai/submit) | Manual auth required | The form requires a KillerSkills sign-in before submission. |
-| [skills.re](https://skills.re/submit) | Manual auth required | The documented flow requires connecting GitHub under Settings → Integrations before selecting a repository and version tag. |
-| [skills.sh](https://www.skills.sh/docs) | No manual form confirmed | The documented distribution path is repository installation with `npx skills add oil-can-man/planprovider-401k-agent-skills`; no separate review form was confirmed. |
+| Directory | Result | Backlink status | Details |
+| --- | --- | --- | --- |
+| [AgenticSkills](https://agenticskills.io/submit) | Blocked | None | The form returned `Submission review queue is not configured.` Do not retry until the site enables its review queue. |
+| [agentskill.sh](https://agentskill.sh/submit) | Failed on the directory | None | A GitHub file URL caused all seven repository skills to be marked failed; a raw `SKILL.md` retry returned `Server Error`. No listing was confirmed. |
+| [askill](https://askill.sh/submit) | Failed on the directory | None | The site found the repository but reported `Found and indexed 0 skills`; the target skill was marked failed. |
+| [Skillery](https://skillery.dev/submit) | Manual auth required | No listing yet | The submit page is gated by “Sign In with GitHub.” |
+| [Claude Skills Directory](https://skillsdir.dev/add) | Manual auth required | No listing yet | Submission is a GitHub issue template and the browser session was not signed in to GitHub. |
+| [KillerSkills](https://killerskills.ai/submit) | Manual auth required | No listing yet | The form requires a KillerSkills sign-in before submission. |
+| [skills.re](https://skills.re/submit) | Manual auth required | No listing yet | The documented flow requires connecting GitHub under Settings → Integrations before selecting a repository and version tag. |
+| [skills.sh](https://www.skills.sh/docs) | No manual form confirmed | No direct backlink | The documented distribution path is repository installation with `npx skills add oil-can-man/planprovider-401k-agent-skills`; no separate review form was confirmed. |
 
 ## MCP directory research from the supplied hit list
 
 These are useful targets for the hosted MCP itself, but they are server directories. They were researched only; no server submission was made in this pass.
 
-| Directory | Submission path / current finding | Why it is not marked submitted |
-| --- | --- | --- |
-| [Official MCP Registry](https://modelcontextprotocol.io/registry/quickstart) | Publish a `server.json` with `mcp-publisher`; GitHub authentication can publish under an `io.github.*` namespace. | The current public repository is documentation and Agent Skills, not a runnable MCP server package with registry metadata. |
-| [Glama](https://glama.ai/) | Maintainer submits or connects a GitHub repository; Glama verifies repository write/admin access. | Server-only workflow; no skill submission path. |
-| [Smithery](https://smithery.ai/docs) | Server publication supports hosted, external URL, and stdio release types. | Server-only workflow; no skill submission path. |
-| [PulseMCP](https://www.pulsemcp.com/servers) | Directory/aggregation target; no verified Agent Skill form was found. | No skill workflow confirmed. |
-| [mcp.so](https://mcp.so/) | Server submission is routed through its GitHub issue workflow. | Server-only workflow. |
-| [Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers) | Accepts a pull request adding a server to the relevant README category. | Server-only list. |
-| [AwesomeMCP.io](https://awesomemcp.io/) | No verifiable submission workflow was found during this pass. | No skill workflow confirmed. |
-| [MCP Toplist](https://mcptoplist.com/) | Aggregates from the Official Registry, Glama, Smithery, mcp.so, and PulseMCP. | No direct skill submission path. |
-| [ModelContext-Protocol.com](https://modelcontext-protocol.com/) | No verifiable submission workflow was found during this pass. | No skill workflow confirmed. |
-| [SafeMCP](https://safemcp.info/) | Public directory that individually categorizes and scores MCP servers. | Server-only directory; no manual skill form found. |
-| [MCPize](https://mcpize.com/platform) | GitHub integration and marketplace publication are tied to deploying an MCP server on the platform. | Not a documentation/skill submission path. |
-| [MCP.run](https://mcp.run/) | No verifiable submission workflow was found during this pass. | No skill workflow confirmed. |
-| [MCP Market](https://mcpmarket.com/submit) | Explicitly supports Agent Skill submissions as well as MCP servers. | Agent Skills were submitted above; no server listing was submitted. |
-| [Cline MCP Marketplace](https://github.com/cline/mcp-marketplace) | Accepts GitHub issues for MCP server submissions. | Server-only workflow. |
-| [MCP Servers.org](https://mcpservers.org/submit) | Website submission path is for MCP server listings. | Server-only workflow. |
-| [UseLoadout MCP Directory](https://www.useloadout.com/) | No verifiable Agent Skill submission workflow was found during this pass. | No skill workflow confirmed. |
-| [Awesome MCP Tools](https://awesome-mcp.tools/) | Public MCP server directory and editorial content site; no Agent Skill submission path was confirmed. | Server-only / no skill workflow confirmed. |
+| Directory | Submission path / current finding | Backlink expectation | Why it is not marked submitted |
+| --- | --- | --- | --- |
+| [Official MCP Registry](https://modelcontextprotocol.io/registry/quickstart) | Publish a `server.json` with `mcp-publisher`; GitHub authentication can publish under an `io.github.*` namespace. | Unknown; a registry metadata record is not the same as a guaranteed SEO-followed backlink. | The current public repository is documentation and Agent Skills, not a runnable MCP server package with registry metadata. |
+| [Glama](https://glama.ai/) | Maintainer submits or connects a GitHub repository; Glama verifies repository write/admin access. | Unknown until a server listing is live; likely source-repository link, but not verified here. | Server-only workflow; no skill submission path. |
+| [Smithery](https://smithery.ai/docs) | Server publication supports hosted, external URL, and stdio release types. | Unknown until a server listing is live. | Server-only workflow; no skill submission path. |
+| [PulseMCP](https://www.pulsemcp.com/servers) | Directory/aggregation target; no verified Agent Skill form was found. | Unknown; no live listing to inspect. | No skill workflow confirmed. |
+| [mcp.so](https://mcp.so/) | Server submission is routed through its GitHub issue workflow. | Unknown until a server listing is live. | Server-only workflow. |
+| [Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers) | Accepts a pull request adding a server to the relevant README category. | A GitHub README entry would be a followed link by default unless the maintainer adds nofollow; not submitted. | Server-only list. |
+| [AwesomeMCP.io](https://awesomemcp.io/) | No verifiable submission workflow was found during this pass. | Unknown. | No skill workflow confirmed. |
+| [MCP Toplist](https://mcptoplist.com/) | Aggregates from the Official Registry, Glama, Smithery, mcp.so, and PulseMCP. | Unknown; aggregator behavior does not guarantee a followed link. | No direct skill submission path. |
+| [ModelContext-Protocol.com](https://modelcontext-protocol.com/) | No verifiable submission workflow was found during this pass. | Unknown. | No skill workflow confirmed. |
+| [SafeMCP](https://safemcp.info/) | Public directory that individually categorizes and scores MCP servers. | Unknown until a live listing is inspected. | Server-only directory; no manual skill form found. |
+| [MCPize](https://mcpize.com/platform) | GitHub integration and marketplace publication are tied to deploying an MCP server on the platform. | Unknown; marketplace link behavior was not verified. | Not a documentation/skill submission path. |
+| [MCP.run](https://mcp.run/) | No verifiable submission workflow was found during this pass. | Unknown. | No skill workflow confirmed. |
+| [MCP Market](https://mcpmarket.com/submit) | Explicitly supports Agent Skill submissions as well as MCP servers. | Free Agent Skill queue excludes the paid “Try Now” link; no followed PlanProvider.Pro backlink is promised. | Agent Skills were submitted above; no server listing was submitted. |
+| [Cline MCP Marketplace](https://github.com/cline/mcp-marketplace) | Accepts GitHub issues for MCP server submissions. | A GitHub issue/repository reference is not a directory backlink until the server is listed; not submitted. | Server-only workflow. |
+| [MCP Servers.org](https://mcpservers.org/submit) | Website submission path is for MCP server listings. | Unknown until a live listing is inspected. | Server-only workflow. |
+| [UseLoadout MCP Directory](https://www.useloadout.com/) | No verifiable Agent Skill submission workflow was found during this pass. | Unknown. | No skill workflow confirmed. |
+| [Awesome MCP Tools](https://awesome-mcp.tools/) | Public MCP server directory and editorial content site; no Agent Skill submission path was confirmed. | Unknown until a live listing is inspected. | Server-only / no skill workflow confirmed. |
 
 ## Manual follow-up
 
@@ -65,7 +74,7 @@ These are useful targets for the hosted MCP itself, but they are server director
 2. **Claude Skills Directory:** Sign in to GitHub, then open the [add-skill issue template](https://github.com/brunogalvao/claude-skills-directory/issues/new?template=add-skill.yml). Submit one issue per skill with the repository/deep link, concise summary, and up to three relevant verticals.
 3. **KillerSkills:** Sign in at [KillerSkills](https://killerskills.ai/login), return to [Submit](https://killerskills.ai/submit), and submit each public `SKILL.md` URL.
 4. **skills.re:** Sign in, open Settings → Integrations → GitHub, authorize access to this repository, then use [skills.re/submit](https://skills.re/submit) to select each skill and a version tag.
-5. **Skillstore:** Check the two status links above for the security audit and review PR. No action is needed unless the audit requests a change.
+5. **Skillstore:** Both listings are now published. The live pages provide followed links to the GitHub source, but not to `planprovider.pro`.
 
 ## Deliberately not attempted
 
