@@ -31,6 +31,28 @@ This file tracks public distribution work for the [PlanProvider.Pro Agent Skills
 - MCP.Directory and MCP Market are still pending/queued, so their final link attributes cannot be confirmed yet.
 - The free MCP Market queue is not the SEO-optimized paid tier: the form says the free option has no “Try Now” link. A paid listing may add a product link, but no paid purchase was made.
 
+## Skill-specific targets: PlanProvider.Pro backlink audit
+
+This pass checked whether each target can create a followed HTML link to [`https://planprovider.pro`](https://planprovider.pro), rather than only linking to the public GitHub source. No new submission was made from this list.
+
+| Target | Skill route / current finding | Followed link to `planprovider.pro` | Recommendation |
+| --- | --- | --- | --- |
+| [OpenAI Skills](https://github.com/openai/skills) | Official workspace/product skills and an official curated GitHub catalog; no public third-party skill submission workflow was found. The [Showcase submission form](https://openai.com/form/showcase-submission/) is a separate product showcase, not a skill directory. | **None confirmed.** | Do not treat this as a public skills-directory backlink route. Consider Showcase only as a separate PlanProvider.Pro product-promotion decision. |
+| [AI Agents Directory Skills Marketplace](https://aiagentsdirectory.com/skills) | Skills appear to be GitHub-indexed. An existing skill detail page exposes “View on GitHub” with `rel="noopener noreferrer"` and no nofollow value, but the page has no website field. The available submission route is [Submit AI Agent](https://aiagentsdirectory.com/submit-agent), not a skill submission form. | **None found.** | Worth monitoring for a followed GitHub source link; not a controlled PlanProvider.Pro backlink. |
+| [OpenAgentSkill](https://www.openagentskill.com/submit) | Public form/API accepts a GitHub repository, category, and tags. The site requires at least 10 GitHub stars; this repository had **1 star** when checked. The form has no website/homepage field. Existing listing pages use followed GitHub links. | **None confirmed.** | Blocked until the repository reaches 10 stars, and still unlikely to provide a PlanProvider.Pro backlink. |
+| [AgentSkills.host](https://agentskills.host/) | The site advertises a marketplace and “Submit a Skill,” but the submission page did not render in the research browser and no public backlink policy or website field could be verified. | **Unknown.** | Manual review required before spending time or submitting. Do not claim a backlink. |
+| [skills.sh](https://www.skills.sh/docs) | Distribution is driven by the `npx skills add owner/repo` GitHub workflow and automatic indexing. No manual submission form or website field was confirmed. | **None confirmed.** | Good source-repository discovery, but not a controlled PlanProvider.Pro backlink route. |
+| [Awesome Skills](https://www.awesomeskills.dev/en/submit) | Already live; the listing’s GitHub “View original” link is followed. | **None found.** | Already submitted. It provides a followed GitHub backlink, not a PlanProvider.Pro backlink. |
+| [Futurepedia](https://www.futurepedia.io/submit-tool) | General AI-tool directory, not a skill registry. The official page showed the $247 Basic Listing as sold out and a $497 one-time Verified Listing; editorial approval applies. | **No followed-link promise.** | Only consider as a separate paid PlanProvider.Pro product listing after approving the fee. Inspect the live listing’s `rel` attribute before counting SEO value. |
+| [There’s An AI For That](https://theresanaiforthat.com/) | General AI-tool directory, not a skill registry. The official submission page could not be verified in this pass; third-party sources point to a paid/editorial “get featured” flow. A third-party directory guide claims dofollow, but that is not authoritative or confirmed on a live listing. | **Unverified.** | Do not submit or count the backlink until the fee, listing URL, and live `rel` attribute are confirmed. |
+
+### Backlink conclusion for this list
+
+- Confirmed followed backlinks to `planprovider.pro` from these targets: **none**.
+- The free skill-directory opportunities primarily produce followed links to the GitHub source repository.
+- Futurepedia and There’s An AI For That may be product-listing opportunities, but they are paid/editorial routes and require separate approval; neither promises a followed PlanProvider.Pro link.
+- The highest-confidence free SEO value remains the GitHub backlink plus directory discovery. A direct PlanProvider.Pro backlink requires a directory with an explicit website field or a product-listing workflow.
+
 ## Agent-skill directories checked
 
 | Directory | Result | Backlink status | Details |
