@@ -1,6 +1,8 @@
 # PlanProvider.Pro MCP
 
-PlanProvider.Pro publishes a hosted, OAuth-authenticated MCP server for retirement-plan provider and Form 5500 research.
+The PlanProvider.Pro MCP lets an AI assistant research retirement plans and the firms that serve them. It combines a searchable provider directory with Form 5500-derived company plan records and links every result back to a canonical PlanProvider.Pro source page.
+
+It is useful for plan sponsors evaluating providers, advisors preparing research, auditors and administrators building market lists, and anyone who needs a fast starting point for retirement-plan research.
 
 ## Remote endpoint
 
@@ -8,9 +10,15 @@ PlanProvider.Pro publishes a hosted, OAuth-authenticated MCP server for retireme
 https://swhejpcukgzywbwacfdv.supabase.co/functions/v1/mcp
 ```
 
-Add the endpoint through the MCP connections or integrations settings of a compatible client. The client should follow the OAuth discovery flow, open PlanProvider.Pro sign-in, and ask the user to approve access.
+Add the endpoint through the MCP connections or integrations settings of a compatible client. The client should follow the OAuth discovery flow, open PlanProvider.Pro sign-in, and ask you to approve access.
 
 The endpoint is public by design. The endpoint URL is not a credential. Never paste an access token into an MCP configuration file or prompt.
+
+## First questions to try
+
+- “Find the retirement plan for Acme Manufacturing and show participants, assets, filing year, listed providers, and the source URL.”
+- “Search for 401(k) auditors in Texas and return a cited shortlist.”
+- “Look up these five employers, identify their current listed providers, and separate facts from inferences.”
 
 ## Tools
 
@@ -28,7 +36,7 @@ Retrieve a published provider profile after its PlanProvider.Pro slug is known.
 
 ## Recommended workflow
 
-1. State the company, plan, provider type, or geography being researched.
+1. State the company, plan, provider type, geography, or named employer list being researched.
 2. Call the narrowest matching MCP tool.
 3. Confirm company-plan matches using sponsor, plan name, EIN, plan number, participants, assets, and filing year.
 4. Follow the returned canonical PlanProvider.Pro URL when the question needs fields beyond the MCP response. Request `Accept: text/markdown` when supported.
@@ -51,4 +59,4 @@ Retrieve a published provider profile after its PlanProvider.Pro slug is known.
 
 ## Important limitations
 
-Form 5500 results are filing-derived and can lag, be amended, or reflect a filing period rather than a current relationship. Do not invent provider relationships, credentials, contact details, assets, participant counts, or intent signals. Account tier controls the available rows and fields.
+Form 5500 results are filing-derived and can lag, be amended, or reflect a filing period rather than a current relationship. Do not invent provider relationships, credentials, contact details, assets, participant counts, or intent signals. Account tier controls the available rows and fields. The MCP is a research tool, not legal, fiduciary, investment, tax, or accounting advice.
