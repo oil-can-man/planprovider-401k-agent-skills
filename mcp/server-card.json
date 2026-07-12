@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "protocolVersion": "2025-11-25",
+  "serverInfo": {
+    "name": "planprovider-pro-mcp",
+    "title": "PlanProvider.Pro",
+    "version": "0.2.0",
+    "websiteUrl": "https://planprovider.pro"
+  },
+  "description": "OAuth-authenticated tools for searching retirement plan providers and Form 5500-derived company plan records.",
+  "documentationUrl": "https://planprovider.pro/form-5500-ai-mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://swhejpcukgzywbwacfdv.supabase.co/functions/v1/mcp"
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "authentication": {
+    "required": true,
+    "type": "oauth2",
+    "resourceMetadataUrl": "https://swhejpcukgzywbwacfdv.supabase.co/functions/v1/mcp/.well-known/oauth-protected-resource",
+    "authorizationServers": [
+      "https://swhejpcukgzywbwacfdv.supabase.co/auth/v1"
+    ]
+  }
+}
