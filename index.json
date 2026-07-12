@@ -37,6 +37,20 @@
       "description": "Pull industry averages, medians, and trends for retirement plan metrics (participation, balances, fees, AUM) sliced by state, plan size, or industry.",
       "url": "https://planprovider.pro/.well-known/agent-skills/research-401k-benchmarks/SKILL.md",
       "digest": "sha256:89e278726b9876211fc273249cf06869d966209b391d93bfbf43dff8560f0453"
+    },
+    {
+      "name": "use-form-5500-mcp",
+      "type": "skill-md",
+      "description": "Connect and use the PlanProvider.Pro Form 5500 MCP for sourced plan and retirement provider research.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/use-form-5500-mcp/SKILL.md",
+      "digest": "sha256:9808b50c2a69b96cd56d024ff1239092e4131e5738d930cd7121fc606e3334b8"
+    },
+    {
+      "name": "plan-prospecting",
+      "type": "skill-md",
+      "description": "Build a sourced retirement-plan prospecting brief from named target employers using the PlanProvider.Pro MCP.",
+      "url": "https://planprovider.pro/.well-known/agent-skills/plan-prospecting/SKILL.md",
+      "digest": "sha256:a8c6f99757fe83e3f74703ce234a11b2ce7c6c38aa5527e164f81abf61f035df"
     }
   ]
 }
